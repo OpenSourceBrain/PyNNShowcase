@@ -3,7 +3,7 @@
     This NeuroML 2 file has been generated from: 
         PyNN v0.11.0
         libNeuroML v0.6.8
-        pyNeuroML v1.3.22
+        pyNeuroML v1.3.25
     </notes>
     <IF_cond_alpha id="IF_cond_alpha_pop_pre" cm="1.0" i_offset="0.9" tau_syn_E="2.0" tau_syn_I="5.0" v_init="-65.0" tau_m="20.0" tau_refrac="5.0" v_reset="-65.0" v_rest="-65.0" v_thresh="-50.0" e_rev_E="0.0" e_rev_I="-70.0"/>
     <IF_cond_alpha id="IF_cond_alpha_pop_post" cm="1.0" i_offset="0.9" tau_syn_E="2.0" tau_syn_I="5.0" v_init="-65.0" tau_m="20.0" tau_refrac="5.0" v_reset="-65.0" v_rest="-65.0" v_thresh="-50.0" e_rev_E="0.0" e_rev_I="-70.0"/>
@@ -17,38 +17,38 @@
             <property tag="radius" value="5"/>
             <property tag="color" value="0 0.6 0"/>
             <instance id="0">
-                <location x="-42.699924151852066" y="4.729036955047805" z="-9.873618042704768"/>
+                <location x="90.050794506160045" y="7.254555410622721" z="39.268687873108753"/>
             </instance>
             <instance id="1">
-                <location x="78.938113344951091" y="26.315870763800774" z="-35.038791824720562"/>
+                <location x="61.304488204048745" y="-59.460091275867221" z="8.858905095534531"/>
             </instance>
             <instance id="2">
-                <location x="27.794170010388306" y="-7.853030988231846" z="-94.727877190272736"/>
+                <location x="-62.570071785081097" y="-10.844079532907912" z="-61.815815933978449"/>
             </instance>
             <instance id="3">
-                <location x="-39.634051807222725" y="-35.968340524988939" z="-26.74170281006225"/>
+                <location x="42.375423132204034" y="71.595363566842991" z="9.005942698898073"/>
             </instance>
             <instance id="4">
-                <location x="-9.410736121125884" y="26.358765985691068" z="-75.199647589865521"/>
+                <location x="-20.021124003171842" y="68.472808807587327" z="-26.18178437775336"/>
             </instance>
         </population>
         <population id="pop_post" component="IF_cond_alpha_pop_post" size="5" type="populationList">
             <property tag="radius" value="5"/>
             <property tag="color" value="0 0.2 0.6"/>
             <instance id="0">
-                <location x="-30.217914865204222" y="179.402262884693499" z="-41.905807576937626"/>
+                <location x="48.678916194264673" y="279.316954300792474" z="-21.690907467921839"/>
             </instance>
             <instance id="1">
-                <location x="13.540511756095786" y="278.225681490259603" z="22.329670872029219"/>
+                <location x="26.883422152791823" y="255.692772966582908" z="-6.507133033574863"/>
             </instance>
             <instance id="2">
-                <location x="21.400564508691922" y="249.419490876899118" z="39.145972615350487"/>
+                <location x="-55.187165174992444" y="266.61320420224979" z="48.892538134082784"/>
             </instance>
             <instance id="3">
-                <location x="-23.828897288424212" y="172.144757981330031" z="-69.797540774751937"/>
+                <location x="-29.859781674876395" y="241.67170994380615" z="52.303168968100323"/>
             </instance>
             <instance id="4">
-                <location x="44.702013145387063" y="200.054255688881625" z="-55.904848619413471"/>
+                <location x="-56.517126882764245" y="252.075622642045374" z="46.648919980159874"/>
             </instance>
         </population>
         <projection id="pop_pre__TO__pop_post" presynapticPopulation="pop_pre" postsynapticPopulation="pop_post" synapse="syn__pop_pre__TO__pop_post">
