@@ -17,38 +17,38 @@
             <property tag="radius" value="5"/>
             <property tag="color" value="0 0.6 0"/>
             <instance id="0">
-                <location x="90.050794506160045" y="7.254555410622721" z="39.268687873108753"/>
+                <location x="4.209700831042507" y="-30.060988524501674" z="-81.982020783889737"/>
             </instance>
             <instance id="1">
-                <location x="61.304488204048745" y="-59.460091275867221" z="8.858905095534531"/>
+                <location x="-57.335015039329647" y="-6.297426392275796" z="-0.448761327616043"/>
             </instance>
             <instance id="2">
-                <location x="-62.570071785081097" y="-10.844079532907912" z="-61.815815933978449"/>
+                <location x="52.759440963081737" y="-19.310997522074146" z="31.141571409768186"/>
             </instance>
             <instance id="3">
-                <location x="42.375423132204034" y="71.595363566842991" z="9.005942698898073"/>
+                <location x="-25.867595815569299" y="-62.416348748711449" z="67.109578171047161"/>
             </instance>
             <instance id="4">
-                <location x="-20.021124003171842" y="68.472808807587327" z="-26.18178437775336"/>
+                <location x="-17.357743788692126" y="24.751165168378499" z="32.114864072799996"/>
             </instance>
         </population>
         <population id="pop_post" component="IF_cond_alpha_pop_post" size="5" type="populationList">
             <property tag="radius" value="5"/>
             <property tag="color" value="0 0.2 0.6"/>
             <instance id="0">
-                <location x="48.678916194264673" y="279.316954300792474" z="-21.690907467921839"/>
+                <location x="1.916209654706091" y="177.082836325877679" z="-80.457283927372018"/>
             </instance>
             <instance id="1">
-                <location x="26.883422152791823" y="255.692772966582908" z="-6.507133033574863"/>
+                <location x="3.848313976389739" y="156.951533198278497" z="-14.941016596081692"/>
             </instance>
             <instance id="2">
-                <location x="-55.187165174992444" y="266.61320420224979" z="48.892538134082784"/>
+                <location x="64.896573629684994" y="195.130355191321598" z="16.953216848059682"/>
             </instance>
             <instance id="3">
-                <location x="-29.859781674876395" y="241.67170994380615" z="52.303168968100323"/>
+                <location x="-6.688354462962809" y="221.60729005120686" z="12.184740549366623"/>
             </instance>
             <instance id="4">
-                <location x="-56.517126882764245" y="252.075622642045374" z="46.648919980159874"/>
+                <location x="8.846145050113407" y="169.077614429419157" z="33.027602199152462"/>
             </instance>
         </population>
         <projection id="pop_pre__TO__pop_post" presynapticPopulation="pop_pre" postsynapticPopulation="pop_post" synapse="syn__pop_pre__TO__pop_post">
