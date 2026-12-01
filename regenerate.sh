@@ -1,6 +1,9 @@
 #!/bin/bash
 set -ex
 
+ruff format */*Test*.py
+ruff check */*Test*.py
+
 ####   Regenerating PyNN from NeuroML2 
 
 cd NeuroML2
