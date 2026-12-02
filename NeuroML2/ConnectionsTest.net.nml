@@ -1,7 +1,7 @@
 <neuroml xmlns="http://www.neuroml.org/schema/neuroml2"  xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.neuroml.org/schema/neuroml2 https://raw.github.com/NeuroML/NeuroML2/development/Schemas/NeuroML2/NeuroML_v2.3.1.xsd" id="ConnectionsTest">
     <notes>
     This NeuroML 2 file has been generated from: 
-        PyNN v0.11.0
+        PyNN v0.14.0.1
         libNeuroML v0.6.8
         pyNeuroML v1.3.25
     </notes>
@@ -17,38 +17,38 @@
             <property tag="radius" value="5"/>
             <property tag="color" value="0 0.6 0"/>
             <instance id="0">
-                <location x="4.209700831042507" y="-30.060988524501674" z="-81.982020783889737"/>
+                <location x="-64.10754129652743" y="-12.107638584137369" z="-15.969972705862357"/>
             </instance>
             <instance id="1">
-                <location x="-57.335015039329647" y="-6.297426392275796" z="-0.448761327616043"/>
+                <location x="-27.61027490464112" y="-8.558579931979637" z="74.797001319853365"/>
             </instance>
             <instance id="2">
-                <location x="52.759440963081737" y="-19.310997522074146" z="31.141571409768186"/>
+                <location x="10.668685139820377" y="58.491016432694785" z="5.125774899742175"/>
             </instance>
             <instance id="3">
-                <location x="-25.867595815569299" y="-62.416348748711449" z="67.109578171047161"/>
+                <location x="90.840107747062234" y="-28.752655346517344" z="5.643324682810347"/>
             </instance>
             <instance id="4">
-                <location x="-17.357743788692126" y="24.751165168378499" z="32.114864072799996"/>
+                <location x="10.94031732524523" y="49.235054066960984" z="-63.997727674264418"/>
             </instance>
         </population>
         <population id="pop_post" component="IF_cond_alpha_pop_post" size="5" type="populationList">
             <property tag="radius" value="5"/>
             <property tag="color" value="0 0.2 0.6"/>
             <instance id="0">
-                <location x="1.916209654706091" y="177.082836325877679" z="-80.457283927372018"/>
+                <location x="-34.639432138033484" y="179.779937660869422" z="82.017542983217638"/>
             </instance>
             <instance id="1">
-                <location x="3.848313976389739" y="156.951533198278497" z="-14.941016596081692"/>
+                <location x="47.950266939122258" y="152.46398507885408" z="25.940000060996237"/>
             </instance>
             <instance id="2">
-                <location x="64.896573629684994" y="195.130355191321598" z="16.953216848059682"/>
+                <location x="-52.044107057332113" y="153.542654327458706" z="-8.479483709957014"/>
             </instance>
             <instance id="3">
-                <location x="-6.688354462962809" y="221.60729005120686" z="12.184740549366623"/>
+                <location x="74.268119573043663" y="218.060639515836982" z="10.18857337102359"/>
             </instance>
             <instance id="4">
-                <location x="8.846145050113407" y="169.077614429419157" z="33.027602199152462"/>
+                <location x="-14.244423828495357" y="231.068284194972193" z="-33.428057514373876"/>
             </instance>
         </population>
         <projection id="pop_pre__TO__pop_post" presynapticPopulation="pop_pre" postsynapticPopulation="pop_post" synapse="syn__pop_pre__TO__pop_post">

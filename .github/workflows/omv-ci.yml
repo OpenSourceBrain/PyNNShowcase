@@ -9,7 +9,7 @@ on:
 jobs:
   build:
 
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
@@ -26,13 +26,12 @@ jobs:
         
     - name: Install OMV
       run: |
-        pip install git+https://github.com/OpenSourceBrain/osb-model-validation@test_pynn012
+        pip install git+https://github.com/OpenSourceBrain/osb-model-validation@test_pynn014
         
     - name: Install additional packages
       run: |
       
         pip install matplotlib "cython<3.1.0"  # let omv handle other deps...
-        pip  install 'numpy==2.2.6' # to test against older numpy versions... TODO: remove when pynn v0.12 used!
         pip install 'ruff<0.16.0'
 
         pip list
